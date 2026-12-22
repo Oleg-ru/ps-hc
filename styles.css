@@ -6,6 +6,11 @@ body {
     background-color: cadetblue;
 }
 
+header a {
+    text-decoration: none;
+    color: white;
+}
+
 label {
     color: brown;
 }
