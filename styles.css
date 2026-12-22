@@ -9,3 +9,7 @@ body {
 label {
     color: brown;
 }
+
+input[type="email"] {
+    background-color: aquamarine;
+}
