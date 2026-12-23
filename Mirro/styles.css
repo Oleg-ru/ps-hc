@@ -7,8 +7,8 @@ header a {
     color: var(--primary);
 }
 
-ul li:nth-child(4) {
-    background-color: cadetblue;
+nav > ul {
+    list-style: none;
 }
 
 h2 {
@@ -35,4 +35,8 @@ button > p {
     font-size: 14px;
     font-weight: 400;
     line-height: 20px;
+}
+
+.created {
+    list-style: none url("./images/check.svg");
 }
