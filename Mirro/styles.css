@@ -38,5 +38,9 @@ button > p {
 }
 
 .created {
-    list-style: none url("./images/check.svg");
+    /*list-style: none url("./images/check.svg");*/
+}
+
+.created > li::marker {
+    content: url("./images/check.svg");
 }
