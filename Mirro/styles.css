@@ -7,6 +7,10 @@ header a {
     color: var(--primary);
 }
 
+ul li:nth-child(4) {
+    background-color: cadetblue;
+}
+
 h2 {
     color: var(--primary);
     font-size: 48px;
